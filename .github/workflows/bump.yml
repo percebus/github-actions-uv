@@ -65,16 +65,16 @@ jobs:
       # update pyproject.toml
       - name: uv-bump
         #
-        # alternatively
-        # run: uvx uv-bump --pyprojecy-toml ${{ inputs.working-directory }}/pyproject.toml
+        # alternatively?
+        # working-directory: ${{ inputs.working-directory }}
+        # run: uvx uv-bump
         #
-        working-directory: ${{ inputs.working-directory }}
-        run: uvx uv-bump
+        run: uvx uv-bump --pyprojecy-toml ${{ inputs.working-directory }}/pyproject.toml
 
       # Update uv.lock
       - name: uv sync --upgrade
-        working-directory: ${{ inputs.working-directory }}
-        run: uv sync --upgrade
+        # working-directory: ${{ inputs.working-directory }}
+        run: uv sync --upgrade --directory ${{ inputs.working-directory }}
 
       # TODO? move to -commons? create a -github?
       # SRC: https://github.com/peter-evans/create-pull-request/
