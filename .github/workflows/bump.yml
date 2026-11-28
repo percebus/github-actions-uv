@@ -69,7 +69,7 @@ jobs:
         # working-directory: ${{ inputs.working-directory }}
         # run: uvx uv-bump
         #
-        run: uvx uv-bump --pyprojecy-toml ${{ inputs.working-directory }}/pyproject.toml
+        run: uvx uv-bump --pyproject-toml ${{ inputs.working-directory }}/pyproject.toml
 
       # Update uv.lock
       - name: uv sync --upgrade
