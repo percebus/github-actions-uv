@@ -55,6 +55,10 @@ jobs:
   uv-bump:
     name: uv-bump
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+
     steps:
       - uses: percebus/github-actions-common/.github/actions/checkout@main
         with:
