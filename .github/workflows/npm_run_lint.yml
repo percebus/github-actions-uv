@@ -1,0 +1,23 @@
+name: npm run lint
+
+on:
+  workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
+  pull_request:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: ${{ github.ref }}-${{ github.workflow }}
+  cancel-in-progress: ${{ github.ref_name != 'main' }}
+  queue: ${{ github.ref_name == 'main' && 'max' || 'single' }}
+
+permissions:
+  contents: read
+
+jobs:
+  npm_lint:
+    uses: percebus/github-actions-npm/.github/workflows/run_script.yml@main
+    name: npm
+    with:
+      script: lint
