@@ -3,7 +3,6 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
-    '.github/workflows/always.yml': []
     '.github/workflows/audit.yml':
         - 'percebus/github-actions-common@main'
         - 'percebus/github-actions-uv@main'
@@ -12,6 +11,8 @@ workflows:
         - 'percebus/github-actions-uv@main'
         - 'peter-evans/create-pull-request@v8.1.3'
     '.github/workflows/dependency-review.yml': []
+    '.github/workflows/github.yml': []
+    '.github/workflows/npm_lint.yml': []
     '.github/workflows/pull_request.yml': []
     '.github/workflows/run_cmd.yml':
         - 'percebus/github-actions-common@main'
@@ -90,7 +91,7 @@ dependencies:
             - 'actions/setup-python@v5'
     'percebus/github-actions-uv@main':
         ref: 'main'
-        commit: 'sha1-50ff3ed72b012523af79e0326ddc11d87aa38357'
+        commit: 'sha1-2d58896164bf638198e27fa5c4d745fc975e3d7a'
         owner_id: 5483088
         repo_id: 953126631
         uses:

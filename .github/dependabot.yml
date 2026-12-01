@@ -24,6 +24,8 @@ updates:
 
   - package-ecosystem: "uv"
     directory: "/"
+    exclude-paths:
+      - assets/**/*
     schedule:
       interval: "weekly"
     cooldown:
@@ -32,12 +34,13 @@ updates:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
 
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    cooldown:
-      default-days: 7
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
+  # TODO? or XXX? they're creating 2x PRs
+  # - package-ecosystem: "pip"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   cooldown:
+  #     default-days: 7
+  #   ignore:
+  #     - dependency-name: "*"
+  #       update-types: ["version-update:semver-major"]
