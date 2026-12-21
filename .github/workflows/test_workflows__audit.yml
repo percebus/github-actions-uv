@@ -7,7 +7,7 @@ on:
       - .github/workflows/audit.yml
       - .github/workflows/actions.lock
       - .github/actions/**
-      - assets/uv/**
+      - python/**
       - "*"
   push:
     branches:
@@ -40,5 +40,5 @@ jobs:
     name: ${{ matrix.project }}/pyproject.toml
     uses: ./.github/workflows/audit.yml
     with:
-      working-directory: ./assets/uv/${{ matrix.project }}
+      working-directory: ./python/${{ matrix.project }}
       continue-on-error: true
