@@ -43,12 +43,10 @@ jobs:
           - agent-framework-sampler-py
 
     name: ${{ matrix.project }}/pyproject.toml
-    env:
-      WORKING_DIRECTORY: assets/uv/${{ matrix.project }}
     steps:
       - uses: percebus/github-actions-common/.github/actions/checkout@main
       - uses: $/.github/actions/setup
       - uses: $/.github/actions/install
         with:
-          working-directory: ${{ env.WORKING_DIRECTORY }}
+          working-directory: ./python/${{ matrix.project }}
           tools-requirements-file: ""
