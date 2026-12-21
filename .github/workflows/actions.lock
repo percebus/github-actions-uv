@@ -79,7 +79,7 @@ dependencies:
         repo_id: 933782845
     'percebus/github-actions-pipx@main':
         ref: 'main'
-        commit: 'sha1-572a0b748c168f0005bb59dd7d5de9ee5b42cff8'
+        commit: 'sha1-c987f7b03f109d627ded1e04cf311bfe2584f794'
         owner_id: 5483088
         repo_id: 934490815
     'percebus/github-actions-python@main':
@@ -91,7 +91,7 @@ dependencies:
             - 'actions/setup-python@v5'
     'percebus/github-actions-uv@main':
         ref: 'main'
-        commit: 'sha1-8d7b0def98a821ac01db5b25defc35fad8c02d92'
+        commit: 'sha1-3f4ee7ea1aa8d774aed721418dddb03b9bad89ba'
         owner_id: 5483088
         repo_id: 953126631
         uses:
