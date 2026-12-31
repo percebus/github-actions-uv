@@ -14,10 +14,16 @@ permissions:
 
 jobs:
   dependency-review:
+    name: github-actions-uv
     uses: ./.github/workflows/dependency-review.yml
     permissions:
       contents: read
       pull-requests: read
+
+  # TODO? move this inside workflows/audit?
+  pip-audit_path:
+    name: ./pyproject.toml
+    uses: percebus/github-actions-pip-audit/.github/workflows/scan_pyproject.yml@main
 
   npm:
     name: npm
