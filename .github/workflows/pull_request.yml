@@ -21,10 +21,10 @@ jobs:
       pull-requests: read
 
   # TODO? move this inside workflows/audit?
-  pip-audit_path:
+  github-actions-pip-audit:
     name: ./pyproject.toml
     uses: percebus/github-actions-pip-audit/.github/workflows/scan_pyproject.yml@main
 
   npm:
-    name: npm
+    name: github-actions-npm
     uses: percebus/github-actions-npm/.github/workflows/audit.yml@main
