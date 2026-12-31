@@ -7,7 +7,7 @@ on:
       - .github/workflows/test_actions__install.yml
       - .github/workflows/actions.lock
       - .github/actions/**
-      - assets/**
+      - python/projects/**
       - "*"
   push:
     branches:
@@ -48,5 +48,5 @@ jobs:
       - uses: $/.github/actions/setup
       - uses: $/.github/actions/install
         with:
-          working-directory: ./python/${{ matrix.project }}
+          working-directory: ./python/projects/${{ matrix.project }}
           tools-requirements-file: ""

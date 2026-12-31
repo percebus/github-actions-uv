@@ -7,8 +7,8 @@ on:
       - .github/workflows/test_actions__tool_install.yml
       - .github/workflows/actions.lock
       - .github/actions/**
-      - assets/uv_python/**
-      - assets/uv_tool/**
+      - python/python-version/**
+      - python/uv_tool/**
       - "*"
   push:
     branches:
@@ -76,7 +76,7 @@ jobs:
       - uses: $/.github/actions/setup
       - uses: $/.github/actions/python_install
         with:
-          working-directory: assets/uv_python/${{ matrix.python-version }}
+          working-directory: python/python-version/${{ matrix.python-version }}
 
       - uses: $/.github/actions/tool_install
       - uses: $/.github/actions/test__tool
@@ -154,7 +154,7 @@ jobs:
 
       - uses: $/.github/actions/tool_install
         with:
-          requirements-file: ./assets/uv_tool/${{ matrix.uv-tool }}/requirements.uv.tool.txt
+          requirements-file: ./python/uv_tool/${{ matrix.uv-tool }}/requirements.uv.tool.txt
 
       - uses: $/.github/actions/pip_freeze
       - uses: $/.github/actions/test__tool

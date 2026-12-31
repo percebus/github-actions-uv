@@ -8,6 +8,8 @@ on:
       - .github/workflows/actions.lock
       - .github/actions/setup/**
       - .github/actions/python_install/**
+      - python/python-version/**
+      - .python-version
   push:
     branches:
       - main
@@ -47,4 +49,4 @@ jobs:
       - uses: $/.github/actions/setup
       - uses: $/.github/actions/python_install
         with:
-          working-directory: assets/uv_python/${{ matrix.python-version }}
+          working-directory: python/python-version/${{ matrix.python-version }}

@@ -9,7 +9,8 @@ on:
       - .github/actions/setup/**
       - .github/actions/python_install/**
       - .github/actions/pip_freeze/**
-      - assets/uv_python/**
+      - python/python-version/**
+      - "*"
   push:
     branches:
       - main
@@ -50,7 +51,7 @@ jobs:
       - uses: $/.github/actions/setup
       - uses: $/.github/actions/python_install
         with:
-          working-directory: assets/uv_python/${{ matrix.python-version }}
+          working-directory: python/python-version/${{ matrix.python-version }}
 
       - uses: $/.github/actions/pip_freeze
 
