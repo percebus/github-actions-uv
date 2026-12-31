@@ -47,4 +47,4 @@ jobs:
         with:
           working-directory: ${{ inputs.working-directory }}
           uv_audit_cli_options: ${{ inputs.uv_audit_cli_options }}
-          continue-on-error: ${{ inputs.continue-on-error && 'true' || 'false' }}
+          continue-on-error: ${{ fromJSON(format('{0}', inputs.continue-on-error)) && 'true' || 'false' }}
