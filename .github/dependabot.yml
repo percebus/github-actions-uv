@@ -32,9 +32,9 @@ updates:
   - package-ecosystem: "uv"
     directory: "/"
     exclude-paths:
-      - python/
-      - python/**
-      - python/**/*
+      - python/projects/
+      - python/projects/**
+      - python/projects/**/*
     schedule:
       interval: "weekly"
     cooldown:
