@@ -19,10 +19,13 @@ jobs:
       contents: read
       pull-requests: read
 
-  # XXX?
-  pipx:
-    name: pipx
+  pip-audit_path:
+    name: github-actions-pipx
     uses: percebus/github-actions-pipx/.github/workflows/run_pip-audit_path.yml@main
+
+  pip-audit:
+    name: github-actions-pipx
+    uses: percebus/github-actions-pipx/.github/workflows/run_pip-audit.yml@main
 
   npm:
     name: npm

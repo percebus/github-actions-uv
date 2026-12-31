@@ -45,3 +45,13 @@ jobs:
     with:
       working-directory: ${{ inputs.working-directory }}
       uv_audit_cli_options: ${{ inputs.uv_audit_cli_options }}
+
+  pip-audit_path:
+    name: github-actions-pipx
+    uses: percebus/github-actions-pipx/.github/workflows/scan_pyproject.yml@main
+
+  pip-audit:
+    name: github-actions-pipx
+    uses: percebus/github-actions-pipx/.github/workflows/scan.yml@main
+    with:
+      audit-requirements-file: requirements.uv.tool.txt
