@@ -8,6 +8,7 @@ on:
       - .github/workflows/actions.lock
       - .github/actions/**
       - python/**
+      - python/**/*
       - "*"
   push:
     branches:
@@ -59,7 +60,7 @@ jobs:
 
     name: ${{ matrix.project }}/pyproject.toml
     env:
-      WORKING_DIRECTORY: ./python/${{ matrix.project }}
+      WORKING_DIRECTORY: ./python/projects/${{ matrix.project }}
     steps:
       - uses: percebus/github-actions-common/.github/actions/checkout@main
       - uses: $/.github/actions/setup
