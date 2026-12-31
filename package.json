@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "github re-usable actions & workflows for uv",
   "scripts": {
-    "_prettier": "prettier .",
+    "_prettier": "npx prettier@latest .",
     "prettier:write": "npm run _prettier -- --write",
     "prettier:check": "npm run _prettier -- --check",
     "lint": "npm run prettier:check",
@@ -28,8 +28,5 @@
   "bugs": {
     "url": "https://github.com/percebus/github-actions-uv/issues"
   },
-  "homepage": "https://github.com/percebus/github-actions-uv#readme",
-  "devDependencies": {
-    "prettier": "^3.10.3"
-  }
+  "homepage": "https://github.com/percebus/github-actions-uv#readme"
 }

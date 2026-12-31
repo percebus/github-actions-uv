@@ -1,10 +1,14 @@
 # github-actions-uv
 
-[![prettier](https://github.com/percebus/github-actions-uv/actions/workflows/npm_run_lint.yml/badge.svg)](https://github.com/percebus/github-actions-uv/actions/workflows/npm_run_lint.yml) [![Pull Request](https://github.com/percebus/github-actions-uv/actions/workflows/pull_request.yml/badge.svg?event=pull_request)](https://github.com/percebus/github-actions-uv/actions/workflows/pull_request.yml)
-
 [`LICENSE`](./LICENSE) | [`TODO`s](./TODO.md)
 
-github re-usable actions &amp; workflows for uv
+Re-usable GitHub actions &amp; workflows for `uv`
+
+- Pull Request
+  - [![Pull Request](https://github.com/percebus/github-actions-uv/actions/workflows/pull_request.yml/badge.svg?event=pull_request)](https://github.com/percebus/github-actions-uv/actions/workflows/pull_request.yml)
+- any
+  - [![prettier](https://github.com/percebus/github-actions-uv/actions/workflows/prettier-check.yml/badge.svg)](https://github.com/percebus/github-actions-uv/actions/workflows/prettier-check.yml)
+  - [![.github](https://github.com/percebus/github-actions-uv/actions/workflows/github.yml/badge.svg)](https://github.com/percebus/github-actions-uv/actions/workflows/github.yml)
 
 ## GitHub
 

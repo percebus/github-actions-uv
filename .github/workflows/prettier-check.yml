@@ -1,4 +1,4 @@
-name: npm run lint
+name: prettier
 
 on:
   workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
@@ -16,8 +16,6 @@ permissions:
   contents: read
 
 jobs:
-  npm_lint:
-    uses: percebus/github-actions-npm/.github/workflows/run_script.yml@main
-    name: npm
-    with:
-      script: lint
+  prettier-check:
+    name: prettier
+    uses: percebus/github-actions-prettier/.github/workflows/check.yml@main

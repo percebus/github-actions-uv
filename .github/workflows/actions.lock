@@ -3,20 +3,9 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
-    '.github/workflows/audit.yml':
-        - 'percebus/github-actions-common@main'
-        - 'percebus/github-actions-uv@main'
-    '.github/workflows/bump.yml':
-        - 'percebus/github-actions-common@main'
-        - 'percebus/github-actions-uv@main'
-        - 'peter-evans/create-pull-request@v8.1.4'
-    '.github/workflows/dependency-review.yml': []
     '.github/workflows/github.yml': []
-    '.github/workflows/npm_run_lint.yml': []
+    '.github/workflows/prettier-check.yml': []
     '.github/workflows/pull_request.yml': []
-    '.github/workflows/run_cmd.yml':
-        - 'percebus/github-actions-common@main'
-        - 'percebus/github-actions-uv@main'
     '.github/workflows/schedule_dependencies.yml': []
     '.github/workflows/test_actions__audit.yml':
         - 'astral-sh/setup-uv@v10.3.3'
@@ -67,7 +56,7 @@ dependencies:
         repo_id: 846733598
     'percebus/github-actions-common@main':
         ref: 'main'
-        commit: 'sha1-d5f6e6b0da1039b7f33794b0669f6bcf6543cb65'
+        commit: 'sha1-01ace4b5cf7cc60c2ec346596aae1257f619f1de'
         owner_id: 5483088
         repo_id: 909365451
         uses:
@@ -79,7 +68,7 @@ dependencies:
         repo_id: 933782845
     'percebus/github-actions-pipx@main':
         ref: 'main'
-        commit: 'sha1-c987f7b03f109d627ded1e04cf311bfe2584f794'
+        commit: 'sha1-4873fcfd13a8005eb419a079ce6b6ce5c5d0b22e'
         owner_id: 5483088
         repo_id: 934490815
     'percebus/github-actions-python@main':
@@ -91,7 +80,7 @@ dependencies:
             - 'actions/setup-python@v5'
     'percebus/github-actions-uv@main':
         ref: 'main'
-        commit: 'sha1-3f4ee7ea1aa8d774aed721418dddb03b9bad89ba'
+        commit: 'sha1-0889fc62f52d4a656e86f882da9b67c1d5721e18'
         owner_id: 5483088
         repo_id: 953126631
         uses:

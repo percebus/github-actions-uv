@@ -21,7 +21,15 @@ runs:
   using: composite
   steps:
     - name: uv audit
+      if: ${{ inputs.continue-on-error == 'true' }}
+      working-directory: ${{ inputs.working-directory }}
+      shell: bash
+      run: uv audit ${{ inputs.uv_audit_cli_options }} || echo "::warning::uv audit found vulnerabilities!"
+      continue-on-error: true
+
+    - name: uv audit
+      if: ${{ inputs.continue-on-error != 'true' }}
       working-directory: ${{ inputs.working-directory }}
       shell: bash
       run: uv audit ${{ inputs.uv_audit_cli_options }}
-      continue-on-error: ${{ inputs.continue-on-error == 'true' }}
+      continue-on-error: false

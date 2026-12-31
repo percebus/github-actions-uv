@@ -20,6 +20,12 @@ on:
         required: false
         default: --locked --preview-features audit-command
 
+      tools-requirements-file:
+        description: '"uv tool install -r {file}" of sorts'
+        type: string
+        required: false
+        default: requirements.uv.tool.txt
+
 permissions:
   contents: read
 
@@ -45,3 +51,11 @@ jobs:
     with:
       working-directory: ${{ inputs.working-directory }}
       uv_audit_cli_options: ${{ inputs.uv_audit_cli_options }}
+
+  # TODO? move this inside audit workflow?
+  pip-audit:
+    name: ${{ inputs.working-directory }}/${{ inputs.tools-requirements-file }}
+    if: ${{ inputs.tools-requirements-file != '' }}
+    uses: percebus/github-actions-pip-audit/.github/workflows/scan.yml@main
+    with:
+      audit-requirements-file: ${{ inputs.tools-requirements-file }}
