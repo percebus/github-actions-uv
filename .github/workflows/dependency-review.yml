@@ -46,9 +46,12 @@ jobs:
       working-directory: ${{ inputs.working-directory }}
       uv_audit_cli_options: ${{ inputs.uv_audit_cli_options }}
 
+  # XXX? redundant w/ dependency-review AND uv audit?
   pip-audit_path:
     name: github-actions-pipx
     uses: percebus/github-actions-pipx/.github/workflows/scan_pyproject.yml@main
+    with:
+      project_path: ${{ inputs.working-directory }}
 
   pip-audit:
     name: github-actions-pipx

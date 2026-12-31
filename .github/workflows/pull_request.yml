@@ -19,14 +19,6 @@ jobs:
       contents: read
       pull-requests: read
 
-  pip-audit_path:
-    name: github-actions-pipx
-    uses: percebus/github-actions-pipx/.github/workflows/run_pip-audit_path.yml@main
-
-  pip-audit:
-    name: github-actions-pipx
-    uses: percebus/github-actions-pipx/.github/workflows/run_pip-audit.yml@main
-
   npm:
     name: npm
     uses: percebus/github-actions-npm/.github/workflows/audit.yml@main
