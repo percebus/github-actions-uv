@@ -48,13 +48,13 @@ jobs:
 
   # XXX? redundant w/ dependency-review AND uv audit?
   pip-audit_path:
-    name: github-actions-pipx
-    uses: percebus/github-actions-pipx/.github/workflows/scan_pyproject.yml@main
+    name: github-actions-pip-audit
+    uses: percebus/github-actions-pip-audit/.github/workflows/scan_pyproject.yml@main
     with:
       project_path: ${{ inputs.working-directory }}
 
   pip-audit:
-    name: github-actions-pipx
-    uses: percebus/github-actions-pipx/.github/workflows/scan.yml@main
+    name: github-actions-pip-audit
+    uses: percebus/github-actions-pip-audit/.github/workflows/scan.yml@main
     with:
       audit-requirements-file: requirements.uv.tool.txt
