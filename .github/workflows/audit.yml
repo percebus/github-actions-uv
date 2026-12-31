@@ -43,7 +43,7 @@ jobs:
       - uses: percebus/github-actions-uv/.github/actions/setup@main
 
       - uses: percebus/github-actions-uv/.github/actions/audit@main
-        continue-on-error: ${{ inputs.continue-on-error }}
+        continue-on-error: ${{ fromJSON(format('{0}', inputs.continue-on-error)) }}
         with:
           working-directory: ${{ inputs.working-directory }}
           uv_audit_cli_options: ${{ inputs.uv_audit_cli_options }}
