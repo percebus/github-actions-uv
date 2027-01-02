@@ -68,7 +68,7 @@ dependencies:
         repo_id: 933782845
     'percebus/github-actions-pipx@main':
         ref: 'main'
-        commit: 'sha1-4873fcfd13a8005eb419a079ce6b6ce5c5d0b22e'
+        commit: 'sha1-52420b9e983931aaa4db56d6ef21a01fffbdc953'
         owner_id: 5483088
         repo_id: 934490815
     'percebus/github-actions-python@main':
@@ -80,13 +80,13 @@ dependencies:
             - 'actions/setup-python@v5'
     'percebus/github-actions-uv@main':
         ref: 'main'
-        commit: 'sha1-0889fc62f52d4a656e86f882da9b67c1d5721e18'
+        commit: 'sha1-a80dcaf013b08d70d3d838d728b1650635419b3f'
         owner_id: 5483088
         repo_id: 953126631
         uses:
             - 'astral-sh/setup-uv@v10.3.3'
-    'peter-evans/create-pull-request@v8.1.4':
-        ref: 'v8.1.4'
-        commit: 'sha1-197560e40247a4a511e4a792e6dbcfbcabd37b03'
+    'peter-evans/create-pull-request@v8.1.5':
+        ref: 'v8.1.5'
+        commit: 'sha1-e5b5aa8e18f676760a46ca8f5678522165749f77'
         owner_id: 18365890
         repo_id: 197176365
